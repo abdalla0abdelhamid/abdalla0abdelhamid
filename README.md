@@ -44,11 +44,6 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdalla0abdelhamid&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdalla0abdelhamid&theme=github-dark)
-
-![Activity Graph](https://raw.githubusercontent.com/abdalla0abdelhamid/abdalla0abdelhamid/activity-output/activity.svg)
 
 ## 🎮 Pacman Contribution Graph
 
