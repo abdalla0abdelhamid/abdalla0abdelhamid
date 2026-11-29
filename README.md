@@ -48,6 +48,8 @@
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdalla0abdelhamid&theme=github-dark)
 
+![Activity Graph](https://raw.githubusercontent.com/abdalla0abdelhamid/abdalla0abdelhamid/activity-output/activity.svg)
+
 ## 🎮 Pacman Contribution Graph
 
 <picture>
